@@ -45,7 +45,7 @@ ex)
 
 ### Multi-Line 
 
-If the string to be translated becomes too long, you can divide it into multiple lines with 'Enter Key' like whay you would do in Word Processors - instead of having to make it a single line. 
+If the string to be translated becomes too long, you can divide it into multiple lines with 'Enter Key' - like what you would normally do in Word Processor - instead of having to make it a single line. 
 
 However, the application will ignore the 'newline with Enter Key', so it will look like as if it were a single sentence.
 
