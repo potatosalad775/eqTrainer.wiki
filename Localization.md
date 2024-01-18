@@ -42,37 +42,3 @@ ex)
 
 // DO NOT TRANSLATE PARAMETERS! = {_TIME}
 ```
-
-### Multi-Line 
-
-If the string to be translated becomes too long, you can divide it into multiple lines with 'Enter Key' - like what you would normally do in Word Processor - instead of having to make it a single line. 
-
-However, the application will ignore the 'newline with Enter Key', so it will look like as if it were a single sentence.
-
-To express line breaks explicitly within application, use the (\n) symbol without parentheses. For more information, see the en.yaml file.
-
-```yaml
-ex1)
-"LONG_TEXT_1" : 
-  "Looooooooooooo
-  oooooooooooong",
--> output)
-Looooooooooooooooooooooooong
-
-ex2)
-"LONG_TEXT_2" : 
-  "Looooooooooooo
-  \noooooooooooong",
--> output)
-Looooooooooooo
-oooooooooooong
-
-ex3)
-"LONG_TEXT_3" : 
-  "Looooooooooooo
-  \n\noooooooooooong",
--> output)
-Looooooooooooo
-
-oooooooooooong
-```
