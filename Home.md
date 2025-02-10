@@ -1,4 +1,4 @@
 Welcome to the eq_trainer wiki! 
 (Still Under Construction)
 
-eqTrainer is a Critical Listening Skill training app, powered by Flutter.
+eqTrainer is an open-source training application for Critical Listening, built with Flutter.
